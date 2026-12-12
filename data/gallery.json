@@ -1,0 +1,98 @@
+[
+  {
+    "title": "The quiet between peaks",
+    "location": "Swiss Alps",
+    "category": "Nature",
+    "imageUrl": "https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1100&q=85",
+    "_id": "368bc836-bfd9-4c6b-8203-05262aa7f0f5",
+    "imagePath": ""
+  },
+  {
+    "title": "A slower kind of blue",
+    "location": "North Shore",
+    "category": "Places",
+    "imageUrl": "https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=1100&q=85",
+    "_id": "79c2bf5c-47a1-4f76-b378-54c4486b8872",
+    "imagePath": ""
+  },
+  {
+    "title": "Where the day begins",
+    "location": "Dolomites, Italy",
+    "category": "Nature",
+    "imageUrl": "https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=1100&q=85",
+    "_id": "dd4464ba-5965-4789-9a4b-af580b46ea2e",
+    "imagePath": ""
+  },
+  {
+    "title": "A little room for wonder",
+    "location": "The countryside",
+    "category": "Places",
+    "imageUrl": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1100&q=85",
+    "_id": "681c0722-dcff-47eb-8457-950b64b11a52",
+    "imagePath": ""
+  },
+  {
+    "title": "After the rain",
+    "location": "Pacific Northwest",
+    "category": "Nature",
+    "imageUrl": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1100&q=85",
+    "_id": "03d4a61f-a1ff-43ca-b389-ca8fd31c5fb4",
+    "imagePath": ""
+  },
+  {
+    "title": "In good company",
+    "location": "Sunday afternoon",
+    "category": "People",
+    "imageUrl": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1100&q=85",
+    "_id": "32b10419-a9c4-4d53-9c59-671de512c6fc",
+    "imagePath": ""
+  },
+  {
+    "title": "The last warm light",
+    "location": "Alpine foothills",
+    "category": "Nature",
+    "imageUrl": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1100&q=85",
+    "_id": "0d9bb7e4-a1fa-4d9f-8bb7-e9d81adec6db",
+    "imagePath": ""
+  },
+  {
+    "title": "A place to return to",
+    "location": "On the road",
+    "category": "Places",
+    "imageUrl": "https://images.unsplash.com/photo-1490730141103-6cac27aaab94?auto=format&fit=crop&w=1100&q=85",
+    "_id": "0c961545-fcce-4758-a139-a0aeeae673e4",
+    "imagePath": ""
+  },
+  {
+    "title": "Eyes in the tall grass",
+    "location": "Maasai Mara, Kenya",
+    "category": "Animals",
+    "imageUrl": "https://images.unsplash.com/photo-1549366021-9f761d450615?auto=format&fit=crop&w=1100&q=85",
+    "_id": "60a8add0-6029-41b8-8a11-f0567e2bb8a4",
+    "imagePath": ""
+  },
+  {
+    "title": "A curious visitor",
+    "location": "South Africa",
+    "category": "Animals",
+    "imageUrl": "https://images.unsplash.com/photo-1535338454770-8be927b5a00b?auto=format&fit=crop&w=1100&q=85",
+    "_id": "c1ff90dd-a4e8-4877-9c01-4fe9b2987589",
+    "imagePath": ""
+  },
+  {
+    "title": "The long way around",
+    "location": "Kyoto, Japan",
+    "category": "Travel",
+    "imageUrl": "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=1100&q=85",
+    "_id": "ba30d85a-c3a2-4179-8db6-813acdaec712",
+    "imagePath": ""
+  },
+  {
+    "title": "A city after the rain",
+    "location": "Lisbon, Portugal",
+    "category": "Travel",
+    "imageUrl": "https://images.unsplash.com/photo-1555881400-74d7acaacd8b?auto=format&fit=crop&w=1100&q=85",
+    "_id": "adfb809c-3a4e-4391-9ccf-fd28b6ab3141",
+    "imagePath": ""
+  }
+]
