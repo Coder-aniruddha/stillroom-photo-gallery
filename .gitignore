@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env
+*.log
+.DS_Store
+server/uploads/*
+!server/uploads/.gitkeep
+data/gallery.json
+data/gallery.json.tmp
+data/users.json
+data/users.json.tmp
